@@ -1,0 +1,51 @@
+# ============================================================
+# .gitignore — Threat Intelligence Engine
+# ============================================================
+
+# --- Environment & Secrets (NEVER commit these) ---
+.env
+*.key
+*.pem
+secrets/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# --- Virtual Environment ---
+venv/
+env/
+.venv/
+ENV/
+
+# --- Logs (may contain sensitive IP data) ---
+logs/*.log
+logs/*.txt
+*.log
+
+# --- IDE & OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# --- Testing & Coverage ---
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- Elasticsearch snapshots / exports ---
+*.ndjson.bak
