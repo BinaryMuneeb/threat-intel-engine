@@ -1,0 +1,74 @@
+ip,label,source,description,expected_severity,actual_severity,threat_score,correct,result_type
+162.243.103.246,MALICIOUS,Feodo Tracker,Botnet C&C Server (Port 443),HIGH,HIGH,69,True,True Positive ✓
+178.62.3.223,MALICIOUS,Feodo Tracker,Botnet C&C Server (Port 443),HIGH,HIGH,59,True,True Positive ✓
+34.204.119.63,MALICIOUS,Feodo Tracker,Botnet C&C Server (Port 443),HIGH,HIGH,63,True,True Positive ✓
+1.12.217.80,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,83,True,True Positive ✓
+1.164.174.157,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,HIGH,65,True,True Positive ✓
+1.214.117.218,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,HIGH,74,True,True Positive ✓
+1.214.197.163,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,99,True,True Positive ✓
+1.214.42.172,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,81,True,True Positive ✓
+1.220.64.218,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,94,True,True Positive ✓
+1.222.42.237,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,78,True,True Positive ✓
+1.238.106.229,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,98,True,True Positive ✓
+1.241.174.81,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,HIGH,72,True,True Positive ✓
+1.30.199.218,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,87,True,True Positive ✓
+1.34.219.246,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,82,True,True Positive ✓
+1.34.51.163,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,85,True,True Positive ✓
+1.53.110.72,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,HIGH,72,True,True Positive ✓
+1.55.210.222,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,82,True,True Positive ✓
+1.55.33.86,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,97,True,True Positive ✓
+1.65.137.81,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,HIGH,64,True,True Positive ✓
+1.92.101.41,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,78,True,True Positive ✓
+1.94.179.216,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,76,True,True Positive ✓
+100.1.130.154,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,MEDIUM,50,False,FALSE NEGATIVE ✗
+100.31.98.49,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,HIGH,51,True,True Positive ✓
+101.100.194.181,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,86,True,True Positive ✓
+101.100.194.199,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,96,True,True Positive ✓
+101.126.11.137,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,92,True,True Positive ✓
+101.126.130.65,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,87,True,True Positive ✓
+101.126.131.101,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,94,True,True Positive ✓
+101.126.135.154,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,91,True,True Positive ✓
+101.126.14.37,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,92,True,True Positive ✓
+101.126.141.34,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,85,True,True Positive ✓
+101.126.143.178,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,76,True,True Positive ✓
+101.126.144.104,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH,CRITICAL,86,True,True Positive ✓
+142.250.202.46,CLEAN,Alexa Top Sites,Legitimate website (google.com),LOW,LOW,8,True,True Negative ✓
+142.250.202.238,CLEAN,Alexa Top Sites,Legitimate website (youtube.com),LOW,LOW,8,True,True Negative ✓
+157.240.227.35,CLEAN,Alexa Top Sites,Legitimate website (facebook.com),LOW,LOW,24,True,True Negative ✓
+172.66.0.227,CLEAN,Alexa Top Sites,Legitimate website (twitter.com),LOW,MEDIUM,45,True,True Negative ✓
+157.240.227.174,CLEAN,Alexa Top Sites,Legitimate website (instagram.com),LOW,LOW,8,True,True Negative ✓
+98.87.170.71,CLEAN,Alexa Top Sites,Legitimate website (amazon.com),LOW,MEDIUM,31,True,True Negative ✓
+103.102.166.224,CLEAN,Alexa Top Sites,Legitimate website (wikipedia.org),LOW,MEDIUM,40,True,True Negative ✓
+151.101.129.140,CLEAN,Alexa Top Sites,Legitimate website (reddit.com),LOW,MEDIUM,41,True,True Negative ✓
+150.171.22.12,CLEAN,Alexa Top Sites,Legitimate website (linkedin.com),LOW,HIGH,51,False,FALSE POSITIVE ✗
+3.211.157.115,CLEAN,Alexa Top Sites,Legitimate website (netflix.com),LOW,MEDIUM,27,True,True Negative ✓
+104.126.37.145,CLEAN,Alexa Top Sites,Legitimate website (ebay.com),LOW,LOW,24,True,True Negative ✓
+13.107.246.63,CLEAN,Alexa Top Sites,Legitimate website (microsoft.com),LOW,LOW,20,True,True Negative ✓
+17.253.144.10,CLEAN,Alexa Top Sites,Legitimate website (apple.com),LOW,MEDIUM,43,True,True Negative ✓
+20.207.73.82,CLEAN,Alexa Top Sites,Legitimate website (github.com),LOW,MEDIUM,40,True,True Negative ✓
+198.252.206.1,CLEAN,Alexa Top Sites,Legitimate website (stackoverflow.com),LOW,MEDIUM,37,True,True Negative ✓
+170.114.52.2,CLEAN,Alexa Top Sites,Legitimate website (zoom.us),LOW,MEDIUM,35,True,True Negative ✓
+192.0.78.17,CLEAN,Alexa Top Sites,Legitimate website (wordpress.com),LOW,MEDIUM,40,True,True Negative ✓
+139.135.58.82,CLEAN,Alexa Top Sites,Legitimate website (adobe.com),LOW,LOW,8,True,True Negative ✓
+104.16.133.229,CLEAN,Alexa Top Sites,Legitimate website (cloudflare.com),LOW,HIGH,64,False,FALSE POSITIVE ✗
+162.159.141.96,CLEAN,Alexa Top Sites,Legitimate website (paypal.com),LOW,MEDIUM,32,True,True Negative ✓
+151.101.67.5,CLEAN,Alexa Top Sites,Legitimate website (cnn.com),LOW,MEDIUM,32,True,True Negative ✓
+151.101.128.81,CLEAN,Alexa Top Sites,Legitimate website (bbc.com),LOW,MEDIUM,36,True,True Negative ✓
+151.101.193.164,CLEAN,Alexa Top Sites,Legitimate website (nytimes.com),LOW,MEDIUM,41,True,True Negative ✓
+3.161.104.97,CLEAN,Alexa Top Sites,Legitimate website (espn.com),LOW,LOW,8,True,True Negative ✓
+44.215.137.99,CLEAN,Alexa Top Sites,Legitimate website (imdb.com),LOW,LOW,8,True,True Negative ✓
+151.101.66.167,CLEAN,Alexa Top Sites,Legitimate website (twitch.tv),LOW,MEDIUM,36,True,True Negative ✓
+35.186.224.24,CLEAN,Alexa Top Sites,Legitimate website (spotify.com),LOW,HIGH,53,False,FALSE POSITIVE ✗
+162.125.248.18,CLEAN,Alexa Top Sites,Legitimate website (dropbox.com),LOW,MEDIUM,40,True,True Negative ✓
+23.1.106.133,CLEAN,Alexa Top Sites,Legitimate website (salesforce.com),LOW,LOW,8,True,True Negative ✓
+138.1.33.162,CLEAN,Alexa Top Sites,Legitimate website (oracle.com),LOW,MEDIUM,40,True,True Negative ✓
+8.8.8.8,CLEAN,Public Infrastructure,Google Public DNS,LOW,LOW,11,True,True Negative ✓
+8.8.4.4,CLEAN,Public Infrastructure,Google Public DNS Secondary,LOW,MEDIUM,43,True,True Negative ✓
+1.1.1.1,CLEAN,Public Infrastructure,Cloudflare DNS,LOW,LOW,11,True,True Negative ✓
+1.0.0.1,CLEAN,Public Infrastructure,Cloudflare DNS Secondary,LOW,MEDIUM,43,True,True Negative ✓
+9.9.9.9,CLEAN,Public Infrastructure,Quad9 DNS,LOW,LOW,21,True,True Negative ✓
+149.112.112.112,CLEAN,Public Infrastructure,Quad9 DNS Secondary,LOW,LOW,1,True,True Negative ✓
+208.67.222.222,CLEAN,Public Infrastructure,OpenDNS,LOW,LOW,1,True,True Negative ✓
+208.67.220.220,CLEAN,Public Infrastructure,OpenDNS Secondary,LOW,LOW,0,True,True Negative ✓
+64.6.64.6,CLEAN,Public Infrastructure,Verisign DNS,LOW,LOW,0,True,True Negative ✓
+64.6.65.6,CLEAN,Public Infrastructure,Verisign DNS Secondary,LOW,LOW,0,True,True Negative ✓

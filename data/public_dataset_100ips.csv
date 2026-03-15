@@ -1,0 +1,74 @@
+ip,label,source,description,expected_severity
+162.243.103.246,MALICIOUS,Feodo Tracker,Botnet C&C Server (Port 443),HIGH
+178.62.3.223,MALICIOUS,Feodo Tracker,Botnet C&C Server (Port 443),HIGH
+34.204.119.63,MALICIOUS,Feodo Tracker,Botnet C&C Server (Port 443),HIGH
+1.12.217.80,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.164.174.157,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.214.117.218,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.214.197.163,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.214.42.172,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.220.64.218,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.222.42.237,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.238.106.229,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.241.174.81,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.30.199.218,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.34.219.246,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.34.51.163,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.53.110.72,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.55.210.222,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.55.33.86,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.65.137.81,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.92.101.41,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+1.94.179.216,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+100.1.130.154,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+100.31.98.49,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+101.100.194.181,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+101.100.194.199,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+101.126.11.137,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+101.126.130.65,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+101.126.131.101,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+101.126.135.154,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+101.126.14.37,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+101.126.141.34,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+101.126.143.178,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+101.126.144.104,MALICIOUS,Blocklist.de,SSH Brute Force Attacker,HIGH
+142.250.202.46,CLEAN,Alexa Top Sites,Legitimate website (google.com),LOW
+142.250.202.238,CLEAN,Alexa Top Sites,Legitimate website (youtube.com),LOW
+157.240.227.35,CLEAN,Alexa Top Sites,Legitimate website (facebook.com),LOW
+172.66.0.227,CLEAN,Alexa Top Sites,Legitimate website (twitter.com),LOW
+157.240.227.174,CLEAN,Alexa Top Sites,Legitimate website (instagram.com),LOW
+98.87.170.71,CLEAN,Alexa Top Sites,Legitimate website (amazon.com),LOW
+103.102.166.224,CLEAN,Alexa Top Sites,Legitimate website (wikipedia.org),LOW
+151.101.129.140,CLEAN,Alexa Top Sites,Legitimate website (reddit.com),LOW
+150.171.22.12,CLEAN,Alexa Top Sites,Legitimate website (linkedin.com),LOW
+3.211.157.115,CLEAN,Alexa Top Sites,Legitimate website (netflix.com),LOW
+104.126.37.145,CLEAN,Alexa Top Sites,Legitimate website (ebay.com),LOW
+13.107.246.63,CLEAN,Alexa Top Sites,Legitimate website (microsoft.com),LOW
+17.253.144.10,CLEAN,Alexa Top Sites,Legitimate website (apple.com),LOW
+20.207.73.82,CLEAN,Alexa Top Sites,Legitimate website (github.com),LOW
+198.252.206.1,CLEAN,Alexa Top Sites,Legitimate website (stackoverflow.com),LOW
+170.114.52.2,CLEAN,Alexa Top Sites,Legitimate website (zoom.us),LOW
+192.0.78.17,CLEAN,Alexa Top Sites,Legitimate website (wordpress.com),LOW
+139.135.58.82,CLEAN,Alexa Top Sites,Legitimate website (adobe.com),LOW
+104.16.133.229,CLEAN,Alexa Top Sites,Legitimate website (cloudflare.com),LOW
+162.159.141.96,CLEAN,Alexa Top Sites,Legitimate website (paypal.com),LOW
+151.101.67.5,CLEAN,Alexa Top Sites,Legitimate website (cnn.com),LOW
+151.101.128.81,CLEAN,Alexa Top Sites,Legitimate website (bbc.com),LOW
+151.101.193.164,CLEAN,Alexa Top Sites,Legitimate website (nytimes.com),LOW
+3.161.104.97,CLEAN,Alexa Top Sites,Legitimate website (espn.com),LOW
+44.215.137.99,CLEAN,Alexa Top Sites,Legitimate website (imdb.com),LOW
+151.101.66.167,CLEAN,Alexa Top Sites,Legitimate website (twitch.tv),LOW
+35.186.224.24,CLEAN,Alexa Top Sites,Legitimate website (spotify.com),LOW
+162.125.248.18,CLEAN,Alexa Top Sites,Legitimate website (dropbox.com),LOW
+23.1.106.133,CLEAN,Alexa Top Sites,Legitimate website (salesforce.com),LOW
+138.1.33.162,CLEAN,Alexa Top Sites,Legitimate website (oracle.com),LOW
+8.8.8.8,CLEAN,Public Infrastructure,Google Public DNS,LOW
+8.8.4.4,CLEAN,Public Infrastructure,Google Public DNS Secondary,LOW
+1.1.1.1,CLEAN,Public Infrastructure,Cloudflare DNS,LOW
+1.0.0.1,CLEAN,Public Infrastructure,Cloudflare DNS Secondary,LOW
+9.9.9.9,CLEAN,Public Infrastructure,Quad9 DNS,LOW
+149.112.112.112,CLEAN,Public Infrastructure,Quad9 DNS Secondary,LOW
+208.67.222.222,CLEAN,Public Infrastructure,OpenDNS,LOW
+208.67.220.220,CLEAN,Public Infrastructure,OpenDNS Secondary,LOW
+64.6.64.6,CLEAN,Public Infrastructure,Verisign DNS,LOW
+64.6.65.6,CLEAN,Public Infrastructure,Verisign DNS Secondary,LOW

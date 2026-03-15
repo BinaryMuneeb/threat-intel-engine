@@ -1,0 +1,14 @@
+# Firewall logs
+2026-02-27 10:15:23 DENY 45.142.212.61 -> 192.168.1.100:443
+
+# IDS/IPS logs
+[2026-02-27 10:15:23] ALERT: Suspicious activity from 185.220.101.34
+
+# Web server logs
+192.168.1.50 - - [27/Feb/2026:10:15:23] "GET /admin" 403 - from 104.244.42.193
+
+# Syslog format
+Feb 27 10:15:23 firewall kernel: [UFW BLOCK] SRC=162.243.103.246
+
+# Custom format
+Connection attempt | Source: 178.62.3.223 | Destination: 10.0.0.5 | BLOCKED
